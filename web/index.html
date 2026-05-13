@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Go Chat Room</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel">
+      <div class="terminal-head">
+        <div>
+          <p class="eyebrow">ws://chat / go realtime</p>
+          <h1>phosphor chat terminal</h1>
+        </div>
+        <div class="terminal-state">
+          <span id="connection-dot" class="dot"></span>
+          <span id="connection-text">Connecting...</span>
+        </div>
+      </div>
+
+      <div class="terminal-copy">
+        <p>type a handle, join the room, and send messages like you’re inside a green-screen console.</p>
+      </div>
+
+      <div class="grid">
+        <div class="row">
+          <label for="name">Handle</label>
+          <input id="name" type="text" maxlength="24" placeholder="operator_07">
+        </div>
+
+        <div class="row">
+          <label for="message">Transmission</label>
+          <div class="composer">
+            <input id="message" type="text" maxlength="280" placeholder="enter message">
+            <button id="send">send</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="typing-slot">
+        <span class="typing-label">typing</span>
+        <span id="typing-indicator" class="typing-indicator">idle</span>
+      </div>
+
+      <div id="messages" class="messages" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
